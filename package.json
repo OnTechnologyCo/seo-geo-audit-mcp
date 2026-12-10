@@ -1,0 +1,30 @@
+{
+  "name": "@ontechnologyco/seo-geo-audit-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "100% offline, zero-dependency Technical SEO & Generative Engine Optimization (GEO) MCP Server for Claude & Cursor — HTML/OpenGraph audit, JSON-LD Rich Results validator, robots.txt AI crawler audit, llms.txt v2.1 validator & GEO citation scorer.",
+  "bin": {
+    "seo-geo-audit-mcp": "./src/server.js"
+  },
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node test_mcp.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "seo",
+    "geo",
+    "schema-org",
+    "json-ld",
+    "opengraph",
+    "llms-txt",
+    "robots-txt",
+    "offline"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
